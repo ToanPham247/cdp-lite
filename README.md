@@ -1,5 +1,9 @@
 # cdp-lite
 
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+
+
 A **minimal Chrome DevTools Protocol client** over a websocket. Just enough to drive a Chromium tab: send a CDP command and get its result, matching responses to requests by id while ignoring the event stream. Script a headless/remote browser without a heavy automation framework.
 
 ## Usage
